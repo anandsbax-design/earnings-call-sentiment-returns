@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+nltk
+yfinance
+transformers
+torch
+datasets
+
+
